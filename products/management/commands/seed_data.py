@@ -56,7 +56,7 @@ DATA = {
     ("Bánh kẹo", "banh-keo"): [
         ("Bánh quy bơ", "hộp", 65000, 15, 100, "Bánh quy bơ giòn thơm, hộp thiếc 400g."),
         ("Kẹo dừa Bến Tre", "gói", 35000, 0, 150, "Kẹo dừa dẻo thơm béo, đặc sản Bến Tre."),
-        ("Socola đen 70%", "thanh", 48000, 0, 70, "Socola đen 70% cacao, vị đắng nhẹ."),''
+        ("Socola đen 70%", "thanh", 48000, 0, 70, "Socola đen 70% cacao, vị đắng nhẹ."),
         ("Snack khoai tây", "gói", 18000, 0, 200, "Snack khoai tây giòn tan, vị tự nhiên."),
     ],
     ("Gia vị", "gia-vi"): [
